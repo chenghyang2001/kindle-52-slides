@@ -1,0 +1,6 @@
+*.stackdump
+core
+*.core
+*.dmp
+Thumbs.db
+.DS_Store
